@@ -1,5 +1,8 @@
 {
   "files.associations": {
-    ".vercelignore": "plaintext"
+    ".vercelignore": "ignore",
+    ".gitignore": "ignore",
+    ".env": "ignore",
+    ".env.local": "ignore"
   }
 }
